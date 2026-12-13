@@ -237,4 +237,4 @@ Watching anime and Investing.
 * **Roll Number:** CY25B036
 * **Fun / Interesting Fact:** Fast learner only if I don't worry about it
 * **Hobbies & Interests:** Dancing, Painting, Exploring new stuffs
-* **Author:** Snehansu Stitaprangya (Her husband)
+* **Author:** Snehansu Stitaprangya
